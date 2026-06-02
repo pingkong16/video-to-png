@@ -6,6 +6,15 @@ A video frame extraction tool using **Dear ImGui + DirectX 11 + FFmpeg API**. Ex
 
 ---
 
+## 📥 直接下载 / Download
+
+> **[⬇ 下载 v1.0 (免编译)](https://github.com/pingkong16/video-to-png/releases/download/v1.0/video-to-png-v1.0.zip)**
+>
+> 解压后直接运行 `视频转png.exe`，无需安装 Visual Studio 或 FFmpeg。
+> 更多版本见 [Releases](https://github.com/pingkong16/video-to-png/releases)。
+
+---
+
 ## 功能特点 / Features
 
 - 🎬 **支持多种视频格式** — MP4, AVI, MKV, MOV, WMV, FLV, WebM, M4V, TS, MTS 等
