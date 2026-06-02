@@ -1,0 +1,48 @@
+# Visual Studio
+.vs/
+*.suo
+*.sln.docstates
+*.vcxproj.user
+
+# Build outputs
+*/Debug/
+*/Release/
+*/x64/
+*/x86/
+**/Debug/**
+**/Release/**
+**/x64/**
+**/x86/**
+[Bb]in/
+[Oo]bj/
+*.tlog/
+*.obj
+*.pdb
+*.ipdb
+*.iobj
+*.log
+*.recipe
+*.FileListAbsolute.txt
+*.lastbuildstate
+
+# Runtime binaries (but not dependency libs)
+*.exe
+*.dll
+*.ilk
+*.exp
+*.vmp.exe
+
+# VS Code
+.vscode/
+
+# ImGui runtime
+imgui.ini
+
+# Archives
+*.zip
+*.7z
+*.rar
+
+# Temporary
+*.tmp
+*.temp
